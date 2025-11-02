@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+   <rss version="2.0">
+    <channel>
+	   <item>
+	     <title>Promene cene u jelovniku</title>
+		 <link>https://restoran016.netlify.app/jelovnik.html</link>
+		 <description>Nagoveštavamo da će u periodu od 27.5.2023 - 1.6.2023 cene biti smanjene za 5%.</description>
+	   </item>
+	</channel>
+</rss>

@@ -1,0 +1,170 @@
+*{
+    margin:0px;
+    padding: 0px;
+}
+body {
+    font-family: "Nunito", sans-serif;
+    font-family: "Nunito Sans", sans-serif;
+  }
+
+
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+body{
+    background-color: #eaf0ff;
+}
+
+.bojatest2{
+    background-color: #eaf0ff;
+}
+.fwb{
+    font-weight: 700;
+}
+.fs{
+    font-size: 20px;
+}
+.natpis{
+    top:45%;
+}
+h1{
+    font-size: 90px;
+}
+h2{
+    font-size: 50px;
+}
+#logo{
+   height: inherit;
+    width: 50%;
+}
+#logoh{
+    padding:10px;
+}
+nav a{
+    font-size: 18px!important;
+}
+#restoran h1{
+    text-shadow: -1px -1px;
+}
+#restoran h2{
+    text-shadow: -1px -1px;
+}
+#restoran h2 span::before{
+    content: "Od 2000.";
+    animation: animate infinite 3s;
+    padding-left: 10px;
+}
+@keyframes animate {
+    75% {
+      content: "do dan danas";
+    }
+  }
+.colorh img{
+    filter: grayscale(100%);
+    filter: gray;
+    -webkit-filter: grayscale(0%);
+    filter: none;
+    transition: 1s ease;
+}
+    
+.colorh img:hover{
+    filter: grayscale(100%);
+    -webkit-filter: grayscale(100%);
+    transition: all 1s ease;
+}
+.atag{
+    background-color: #18181E;
+    color: #f2f5f3;
+    border: none;
+}
+
+.info2{
+    text-align: center;
+    color:#fff;
+    width: 80%;
+}
+.bojatest{
+    background-color: #f2745f;
+}
+.linija{
+    border-bottom: 2px solid #f2f5f3;
+}
+img {
+    vertical-align: middle;
+    border-style: none;
+}
+.slike {
+    width: 40%;
+    margin: 10px;
+    overflow: hidden;
+    background-color: #18181E;
+}
+.slovav{
+    font-size: 15px;
+}
+footer ul li i {
+
+    font-size: 15px;
+    margin-right: 5px;
+    padding: 8px;
+}
+.dugme{
+    border: 1px #18181E;
+}
+.dugme:hover{
+    background-color: #eaf0ff;
+    color: #18181E;
+}
+@media screen and (max-width:580px){
+    .margina{
+        margin-bottom: 20px!important;
+    }
+    .flc{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media screen and (max-width:1014px){
+    .natpis{
+        top:10%;
+    }
+}
+
+.btn-primary{
+    background-color: #f2745f;
+    --bs-btn-active-bg: none;
+}
+.form-row{
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: -5px;
+    margin-left: -5px;
+}
+.forma{
+    width:49%;
+}
+#formam{
+    margin-left: 5px;
+}
+#posalji{
+    display: block;
+    
+}
+iframe{
+    width: 100%;
+}
+.oAutoru{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+}
+.oAutoru a{
+    text-decoration: underline;
+    color:#18181E
+}
